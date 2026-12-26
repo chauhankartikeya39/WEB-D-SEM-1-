@@ -1,0 +1,33 @@
+        .plans {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 40px;
+            border: 2px solid gray;
+            flex-wrap: wrap;
+        }
+
+        .plan {
+            width: 180px;
+            padding: 20px;
+            border: 2px solid gray;
+            text-align: center;
+            margin: 10px;
+        }
+
+        
+        .pro {
+            background-color: lightblue;
+            border: 3px solid blue;
+            padding: 35px 20px;
+        }
+
+        @media (max-width: 600px) {
+            .plans {
+                flex-direction: column;
+            }
+
+            .plan {
+                width: 70%;
+            }
+        }
